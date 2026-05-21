@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Advogado Trabalhista | Atendimento pelo WhatsApp</title>
+    <meta
+      name="description"
+      content="Advogado especializado em Direito do Trabalho para verbas rescisórias, horas extras, FGTS, justa causa, assédio moral e acordos trabalhistas. Fale pelo WhatsApp."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Advogado Trabalhista | Atendimento pelo WhatsApp" />
+    <meta
+      property="og:description"
+      content="Entenda seus direitos trabalhistas e receba orientação jurídica com atendimento direto pelo WhatsApp."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="hero-advogado-trabalhista.jpeg" />
+    <style>
+      :root {
+        --ink: #17202a;
+        --muted: #5b6570;
+        --line: #d9dfde;
+        --paper: #f7f5f0;
+        --white: #ffffff;
+        --forest: #1f4d3a;
+        --forest-dark: #16382a;
+        --gold: #b68b42;
+        --gold-soft: #f0dfbd;
+        --whatsapp: #1fa855;
+        --shadow: 0 18px 48px rgba(23, 32, 42, 0.14);
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: var(--paper);
+        line-height: 1.55;
+      }
+
+      body,
+      button,
+      input,
+      textarea {
+        font: inherit;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .container {
+        width: min(1120px, calc(100% - 32px));
+        margin: 0 auto;
+      }
+
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+        background: rgba(22, 56, 42, 0.94);
+        color: var(--white);
+        backdrop-filter: blur(14px);
+      }
+
+      .topbar__inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 72px;
+        gap: 18px;
+      }
+
+      .brand {
+        display: grid;
+        gap: 0;
+      }
+
+      .brand strong {
+        font-size: 1.02rem;
+        line-height: 1.2;
+      }
+
+      .brand span {
+        color: rgba(255, 255, 255, 0.72);
+        font-size: 0.84rem;
+      }
+
+      .nav {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        color: rgba(255, 255, 255, 0.8);
+        font-size: 0.94rem;
+      }
+
+      .nav a:hover {
+        color: var(--white);
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        padding: 0 20px;
+        border: 0;
+        border-radius: 6px;
+        background: var(--forest);
+        color: var(--white);
+        font-weight: 800;
+        letter-spacing: 0;
+        box-shadow: 0 10px 28px rgba(31, 77, 58, 0.2);
+        cursor: pointer;
+        transition:
+          transform 180ms ease,
+          box-shadow 180ms ease,
+          background 180ms ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 14px 34px rgba(31, 77, 58, 0.26);
+      }
+
+      .btn--wa {
+        background: var(--whatsapp);
+        box-shadow: 0 10px 28px rgba(31, 168, 85, 0.22);
+      }
+
+      .btn--outline {
+        background: transparent;
+        border: 1px solid rgba(255, 255, 255, 0.42);
+        box-shadow: none;
+      }
+
+      .hero {
+        position: relative;
+        min-height: calc(100vh - 72px);
+        display: grid;
+        align-items: center;
+        overflow: hidden;
+        color: var(--white);
+        background-color: #0d201c;
+        background-image:
+          linear-gradient(90deg, rgba(13, 32, 28, 0.98), rgba(13, 32, 28, 0.84) 48%, rgba(13, 32, 28, 0.18)),
+          url("hero-advogado-trabalhista.jpeg");
+        background-position:
+          left top,
+          right 9% bottom;
+        background-size:
+          cover,
+          auto calc(100% - 18px);
+        background-repeat: no-repeat;
+      }
+
+      .hero::after {
+        content: "";
+        position: absolute;
+        inset: auto 0 0;
+        height: 110px;
+        background: linear-gradient(180deg, transparent, var(--paper));
+      }
+
+      .hero__content {
+        position: relative;
+        z-index: 1;
+        width: min(660px, 100%);
+        padding: 84px 0 124px;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        margin: 0 0 18px;
+        color: var(--gold-soft);
+        font-size: 0.85rem;
+        font-weight: 900;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+      }
+
+      .eyebrow::before {
+        content: "";
+        width: 34px;
+        height: 2px;
+        background: var(--gold);
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      h1 {
+        margin-bottom: 18px;
+        font-size: clamp(2.35rem, 6vw, 4.85rem);
+        line-height: 1.02;
+        letter-spacing: 0;
+      }
+
+      .hero p {
+        max-width: 610px;
+        color: rgba(255, 255, 255, 0.86);
+        font-size: clamp(1.05rem, 2vw, 1.24rem);
+      }
+
+      .hero__actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 30px;
+      }
+
+      .trustbar {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1px;
+        margin-top: -62px;
+        position: relative;
+        z-index: 3;
+        overflow: hidden;
+        border-radius: 8px;
+        box-shadow: var(--shadow);
+        background: var(--line);
+      }
+
+      .trustbar div {
+        min-height: 124px;
+        padding: 24px;
+        background: var(--white);
+      }
+
+      .trustbar strong {
+        display: block;
+        margin-bottom: 6px;
+        color: var(--forest-dark);
+        font-size: 1.05rem;
+      }
+
+      .trustbar span {
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      section {
+        padding: 84px 0;
+      }
+
+      .section-head {
+        max-width: 720px;
+        margin-bottom: 34px;
+      }
+
+      .section-head h2 {
+        margin-bottom: 12px;
+        font-size: clamp(2rem, 4vw, 3rem);
+        line-height: 1.1;
+        letter-spacing: 0;
+      }
+
+      .section-head p {
+        color: var(--muted);
+        font-size: 1.06rem;
+      }
+
+      .pain-grid,
+      .service-grid,
+      .faq-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+
+      .pain,
+      .service,
+      .faq-item,
+      .step,
+      .contact-panel {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--white);
+      }
+
+      .pain,
+      .service {
+        padding: 24px;
+      }
+
+      .pain span,
+      .service span,
+      .step span {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 38px;
+        height: 38px;
+        margin-bottom: 18px;
+        border-radius: 999px;
+        background: var(--gold-soft);
+        color: var(--forest-dark);
+        font-weight: 900;
+      }
+
+      .pain h3,
+      .service h3 {
+        margin-bottom: 8px;
+        font-size: 1.12rem;
+        line-height: 1.24;
+      }
+
+      .pain p,
+      .service p {
+        margin-bottom: 0;
+        color: var(--muted);
+      }
+
+      .split {
+        display: grid;
+        grid-template-columns: minmax(0, 0.96fr) minmax(360px, 0.74fr);
+        align-items: center;
+        gap: 56px;
+      }
+
+      .portrait {
+        overflow: hidden;
+        border-radius: 8px;
+        box-shadow: var(--shadow);
+      }
+
+      .portrait img {
+        width: 100%;
+        aspect-ratio: 4 / 5;
+        object-fit: cover;
+      }
+
+      .steps {
+        display: grid;
+        gap: 14px;
+      }
+
+      .step {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 18px;
+        padding: 22px;
+      }
+
+      .step span {
+        margin: 0;
+      }
+
+      .step h3 {
+        margin-bottom: 4px;
+        font-size: 1.05rem;
+      }
+
+      .step p {
+        margin-bottom: 0;
+        color: var(--muted);
+      }
+
+      .band {
+        background: var(--forest-dark);
+        color: var(--white);
+      }
+
+      .band .section-head p,
+      .band .service p {
+        color: rgba(255, 255, 255, 0.75);
+      }
+
+      .band .service {
+        border-color: rgba(255, 255, 255, 0.14);
+        background: rgba(255, 255, 255, 0.06);
+      }
+
+      .cta-strip {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        gap: 24px;
+        padding: 34px;
+        border-radius: 8px;
+        background: var(--white);
+        box-shadow: var(--shadow);
+      }
+
+      .cta-strip h2 {
+        margin-bottom: 8px;
+        font-size: clamp(1.8rem, 3vw, 2.45rem);
+        line-height: 1.14;
+      }
+
+      .cta-strip p {
+        margin-bottom: 0;
+        color: var(--muted);
+      }
+
+      .faq-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .faq-item {
+        overflow: hidden;
+      }
+
+      .faq-item button {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        min-height: 68px;
+        gap: 18px;
+        padding: 20px 22px;
+        border: 0;
+        background: var(--white);
+        color: var(--ink);
+        text-align: left;
+        font-weight: 850;
+        cursor: pointer;
+      }
+
+      .faq-item button span {
+        flex: 0 0 auto;
+        color: var(--gold);
+        font-size: 1.4rem;
+        line-height: 1;
+      }
+
+      .faq-item p {
+        display: none;
+        margin: 0;
+        padding: 0 22px 22px;
+        color: var(--muted);
+      }
+
+      .faq-item.is-open p {
+        display: block;
+      }
+
+      .faq-item.is-open button span {
+        transform: rotate(45deg);
+      }
+
+      .contact {
+        background: #ece8df;
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 0.9fr) minmax(330px, 0.7fr);
+        gap: 28px;
+      }
+
+      .contact-panel {
+        padding: 28px;
+      }
+
+      .contact-panel h2 {
+        margin-bottom: 10px;
+        font-size: clamp(1.9rem, 3vw, 2.7rem);
+        line-height: 1.1;
+      }
+
+      .contact-panel p {
+        color: var(--muted);
+      }
+
+      .form {
+        display: grid;
+        gap: 12px;
+      }
+
+      .form label {
+        display: grid;
+        gap: 6px;
+        color: var(--muted);
+        font-size: 0.9rem;
+        font-weight: 750;
+      }
+
+      .form input,
+      .form textarea {
+        width: 100%;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 13px 14px;
+        background: #fbfaf7;
+        color: var(--ink);
+        outline: 0;
+      }
+
+      .form textarea {
+        min-height: 118px;
+        resize: vertical;
+      }
+
+      .form input:focus,
+      .form textarea:focus {
+        border-color: var(--forest);
+        box-shadow: 0 0 0 4px rgba(31, 77, 58, 0.1);
+      }
+
+      .note {
+        margin-top: 14px;
+        color: var(--muted);
+        font-size: 0.88rem;
+      }
+
+      footer {
+        padding: 34px 0 92px;
+        background: var(--forest-dark);
+        color: rgba(255, 255, 255, 0.74);
+        font-size: 0.92rem;
+      }
+
+      footer strong {
+        color: var(--white);
+      }
+
+      .floating-wa {
+        position: fixed;
+        right: 18px;
+        bottom: 18px;
+        z-index: 30;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 58px;
+        padding: 0 22px;
+        border-radius: 999px;
+        background: var(--whatsapp);
+        color: var(--white);
+        font-weight: 900;
+        box-shadow: 0 16px 38px rgba(31, 168, 85, 0.34);
+      }
+
+      @media (max-width: 900px) {
+        .nav {
+          display: none;
+        }
+
+        .hero {
+          background-image:
+            linear-gradient(180deg, rgba(13, 32, 28, 0.94), rgba(13, 32, 28, 0.76) 56%, rgba(13, 32, 28, 0.38)),
+            url("hero-advogado-trabalhista.jpeg");
+          background-position:
+            left top,
+            center top;
+          background-size:
+            cover,
+            cover;
+        }
+
+        .trustbar,
+        .pain-grid,
+        .service-grid,
+        .faq-grid,
+        .split,
+        .contact-grid,
+        .cta-strip {
+          grid-template-columns: 1fr;
+        }
+
+        .trustbar {
+          margin-top: -44px;
+        }
+
+        .split,
+        .contact-grid {
+          gap: 28px;
+        }
+
+        section {
+          padding: 62px 0;
+        }
+      }
+
+      @media (max-width: 560px) {
+        .container {
+          width: min(100% - 24px, 1120px);
+        }
+
+        .topbar__inner {
+          min-height: 64px;
+        }
+
+        .topbar .btn {
+          min-height: 42px;
+          padding: 0 12px;
+          font-size: 0.88rem;
+        }
+
+        .brand span {
+          display: none;
+        }
+
+        .hero {
+          min-height: 720px;
+        }
+
+        .hero__content {
+          padding: 58px 0 108px;
+        }
+
+        .hero__actions,
+        .hero__actions .btn,
+        .cta-strip .btn,
+        .form .btn {
+          width: 100%;
+        }
+
+        .trustbar div,
+        .pain,
+        .service,
+        .contact-panel,
+        .cta-strip {
+          padding: 20px;
+        }
+
+        .floating-wa {
+          right: 12px;
+          bottom: 12px;
+          left: 12px;
+          min-height: 54px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a class="brand" href="#inicio" aria-label="Início">
+          <strong>Felipe Advocacia Trabalhista</strong>
+          <span>Direito do Trabalho para empregados</span>
+        </a>
+        <nav class="nav" aria-label="Navegação principal">
+          <a href="#dores">Dores</a>
+          <a href="#atuacao">Atuação</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a class="btn btn--wa js-whatsapp" href="#" data-message="Olá, vim pelo Google e preciso falar com um advogado trabalhista.">
+          WhatsApp
+        </a>
+      </div>
+    </header>
+
+    <main id="inicio">
+      <section class="hero" aria-label="Advogado trabalhista">
+        <div class="container hero__content">
+          <p class="eyebrow">Advogado especializado em Direito do Trabalho</p>
+          <h1>Problema no trabalho? Entenda seus direitos antes de decidir.</h1>
+          <p>
+            Atendimento jurídico para trabalhadores com dúvidas sobre rescisão, horas extras, FGTS,
+            justa causa, assédio moral, acidente de trabalho e acordos. Fale pelo WhatsApp e explique
+            seu caso com segurança.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--wa js-whatsapp" href="#" data-message="Olá, preciso de orientação sobre um problema trabalhista. Pode me ajudar?">
+              Falar com advogado agora
+            </a>
+            <a class="btn btn--outline" href="#dores">Ver situações atendidas</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="container trustbar" aria-label="Diferenciais do atendimento">
+        <div>
+          <strong>Atendimento direto</strong>
+          <span>Contato inicial pelo WhatsApp para entender a urgência do seu caso.</span>
+        </div>
+        <div>
+          <strong>Análise individual</strong>
+          <span>Cada situação é avaliada conforme documentos, datas e provas disponíveis.</span>
+        </div>
+        <div>
+          <strong>Orientação clara</strong>
+          <span>Você recebe próximos passos objetivos, sem promessa de resultado.</span>
+        </div>
+      </div>
+
+      <section id="dores">
+        <div class="container">
+          <div class="section-head">
+            <h2>Quando procurar um advogado trabalhista?</h2>
+            <p>
+              Muitas perdas acontecem porque o trabalhador espera demais ou assina documentos sem
+              saber o impacto. Se uma destas situações parece familiar, vale buscar orientação.
+            </p>
+          </div>
+          <div class="pain-grid">
+            <article class="pain">
+              <span>01</span>
+              <h3>Fui demitido e acho que recebi menos do que deveria</h3>
+              <p>Verbas rescisórias, aviso-prévio, férias, 13º, multa do FGTS e guias podem ser conferidos.</p>
+            </article>
+            <article class="pain">
+              <span>02</span>
+              <h3>Faço horas extras e não recebo corretamente</h3>
+              <p>Jornada, banco de horas, intervalo, escala e registros podem indicar diferenças a cobrar.</p>
+            </article>
+            <article class="pain">
+              <span>03</span>
+              <h3>Sofri assédio, perseguição ou humilhação</h3>
+              <p>Mensagens, testemunhas e histórico de conduta ajudam a avaliar medidas possíveis.</p>
+            </article>
+            <article class="pain">
+              <span>04</span>
+              <h3>Fui dispensado por justa causa</h3>
+              <p>A justa causa exige critérios específicos e pode ser contestada quando aplicada indevidamente.</p>
+            </article>
+            <article class="pain">
+              <span>05</span>
+              <h3>Trabalhei sem carteira assinada</h3>
+              <p>É possível analisar vínculo empregatício, diferenças salariais, FGTS e demais reflexos.</p>
+            </article>
+            <article class="pain">
+              <span>06</span>
+              <h3>Sofri acidente ou adoeci pelo trabalho</h3>
+              <p>Estabilidade, indenização, afastamento e documentação médica precisam ser avaliados com cuidado.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" id="atuacao">
+        <div class="container">
+          <div class="section-head">
+            <h2>Atuação em direitos do trabalhador</h2>
+            <p>
+              A página foi pensada para quem chegou pelo Google com uma dúvida urgente e precisa
+              entender se existe caminho jurídico para o problema.
+            </p>
+          </div>
+          <div class="service-grid">
+            <article class="service">
+              <span>✓</span>
+              <h3>Rescisão e verbas trabalhistas</h3>
+              <p>Conferência de pagamentos, descontos, multas, guias e prazos após a demissão.</p>
+            </article>
+            <article class="service">
+              <span>✓</span>
+              <h3>Horas extras e jornada</h3>
+              <p>Análise de ponto, escalas, banco de horas, intervalo intrajornada e trabalho aos domingos.</p>
+            </article>
+            <article class="service">
+              <span>✓</span>
+              <h3>Reconhecimento de vínculo</h3>
+              <p>Casos de trabalho sem registro, pejotização, informalidade ou contrato irregular.</p>
+            </article>
+            <article class="service">
+              <span>✓</span>
+              <h3>Assédio moral e danos</h3>
+              <p>Orientação sobre provas, registros e medidas em situações de constrangimento no trabalho.</p>
+            </article>
+            <article class="service">
+              <span>✓</span>
+              <h3>FGTS e adicionais</h3>
+              <p>Diferenças de FGTS, insalubridade, periculosidade, adicional noturno e comissões.</p>
+            </article>
+            <article class="service">
+              <span>✓</span>
+              <h3>Acordos e ações trabalhistas</h3>
+              <p>Estratégia para negociação, mediação e eventual reclamação trabalhista.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container split">
+          <div>
+            <div class="section-head">
+              <h2>Como funciona o atendimento</h2>
+              <p>
+                O objetivo é sair da dúvida para um plano claro: o que ocorreu, quais documentos
+                existem e quais próximos passos fazem sentido para o seu caso.
+              </p>
+            </div>
+            <div class="steps">
+              <article class="step">
+                <span>1</span>
+                <div>
+                  <h3>Você envia um resumo pelo WhatsApp</h3>
+                  <p>Conte o que aconteceu, cargo, datas principais e qual é sua preocupação.</p>
+                </div>
+              </article>
+              <article class="step">
+                <span>2</span>
+                <div>
+                  <h3>Documentos e provas são organizados</h3>
+                  <p>Contrato, holerites, rescisão, prints, ponto, exames ou mensagens podem ser solicitados.</p>
+                </div>
+              </article>
+              <article class="step">
+                <span>3</span>
+                <div>
+                  <h3>Você recebe orientação sobre caminhos possíveis</h3>
+                  <p>Com base na análise, são explicadas alternativas, riscos, prazos e próximos passos.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+          <figure class="portrait">
+            <img src="advogado-atendimento.jpeg" alt="Advogado trabalhista em atendimento no escritório" />
+          </figure>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <div class="cta-strip">
+            <div>
+              <h2>Está com prazo, medo de assinar algo ou dúvida sobre valores?</h2>
+              <p>Chame no WhatsApp e envie um resumo. Quanto mais cedo a situação for analisada, melhor a organização dos documentos.</p>
+            </div>
+            <a class="btn btn--wa js-whatsapp" href="#" data-message="Olá, tenho uma dúvida trabalhista e gostaria de analisar meu caso.">
+              Iniciar conversa
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="container">
+          <div class="section-head">
+            <h2>Perguntas frequentes</h2>
+            <p>Respostas rápidas para as dúvidas mais comuns de quem busca um advogado trabalhista pelo Google.</p>
+          </div>
+          <div class="faq-grid">
+            <article class="faq-item is-open">
+              <button type="button" aria-expanded="true">
+                Quanto tempo tenho para entrar com ação trabalhista?
+                <span aria-hidden="true">+</span>
+              </button>
+              <p>Em regra, o trabalhador pode cobrar direitos dos últimos 5 anos, observado o prazo de até 2 anos após o fim do contrato. A contagem depende do caso concreto.</p>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false">
+                Posso procurar advogado antes de ser demitido?
+                <span aria-hidden="true">+</span>
+              </button>
+              <p>Sim. A orientação preventiva ajuda a entender riscos, reunir provas corretamente e evitar decisões precipitadas durante o contrato.</p>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false">
+                Preciso ter todos os documentos?
+                <span aria-hidden="true">+</span>
+              </button>
+              <p>Não necessariamente. Holerites, contrato, rescisão, extrato do FGTS, prints, mensagens e testemunhas podem ajudar, mas a lista ideal depende da situação.</p>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false">
+                A empresa fica sabendo que eu consultei um advogado?
+                <span aria-hidden="true">+</span>
+              </button>
+              <p>O contato com advogado é sigiloso. A empresa só toma ciência se houver medida formal, acordo ou comunicação necessária ao caso.</p>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false">
+                Tenho direito mesmo trabalhando sem registro?
+                <span aria-hidden="true">+</span>
+              </button>
+              <p>Pode haver direitos quando os requisitos de vínculo estão presentes. É necessário analisar rotina, subordinação, pagamento, pessoalidade e continuidade.</p>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false">
+                O atendimento garante ganho da ação?
+                <span aria-hidden="true">+</span>
+              </button>
+              <p>Não. Nenhum advogado pode garantir resultado. A atuação serve para analisar provas, orientar caminhos e defender seus direitos com responsabilidade técnica.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contato">
+        <div class="container contact-grid">
+          <div class="contact-panel">
+            <h2>Fale com um advogado trabalhista pelo WhatsApp</h2>
+            <p>
+              Envie seu nome, cidade e uma descrição breve do problema. O primeiro retorno serve
+              para entender a situação e indicar quais informações são necessárias para análise.
+            </p>
+            <a class="btn btn--wa js-whatsapp" href="#" data-message="Olá, vim pela página e gostaria de atendimento em Direito do Trabalho.">
+              Chamar no WhatsApp
+            </a>
+            <p class="note">
+              Substitua o número do WhatsApp no código antes de publicar a campanha.
+            </p>
+          </div>
+          <div class="contact-panel">
+            <form class="form" id="leadForm">
+              <label>
+                Nome
+                <input name="nome" autocomplete="name" placeholder="Seu nome" required />
+              </label>
+              <label>
+                Telefone
+                <input name="telefone" autocomplete="tel" placeholder="(00) 00000-0000" required />
+              </label>
+              <label>
+                O que aconteceu?
+                <textarea name="caso" placeholder="Ex.: fui demitido e tenho dúvidas sobre a rescisão" required></textarea>
+              </label>
+              <button class="btn btn--wa" type="submit">Enviar pelo WhatsApp</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <strong>Felipe Advocacia Trabalhista.</strong>
+        Atendimento jurídico em Direito do Trabalho. Informações desta página têm caráter geral e
+        não substituem análise individual do caso.
+      </div>
+    </footer>
+
+    <a class="floating-wa js-whatsapp" href="#" data-message="Olá, preciso falar com um advogado trabalhista.">
+      Falar no WhatsApp
+    </a>
+
+    <script>
+      const WHATSAPP_NUMBER = "5500000000000";
+
+      function whatsappUrl(message) {
+        return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      }
+
+      document.querySelectorAll(".js-whatsapp").forEach((link) => {
+        link.href = whatsappUrl(link.dataset.message || "Olá, preciso de atendimento trabalhista.");
+      });
+
+      document.querySelectorAll(".faq-item button").forEach((button) => {
+        button.addEventListener("click", () => {
+          const item = button.closest(".faq-item");
+          const isOpen = item.classList.toggle("is-open");
+          button.setAttribute("aria-expanded", String(isOpen));
+        });
+      });
+
+      document.getElementById("leadForm").addEventListener("submit", (event) => {
+        event.preventDefault();
+        const data = new FormData(event.currentTarget);
+        const message = [
+          "Olá, vim pela página de Direito do Trabalho.",
+          `Nome: ${data.get("nome")}`,
+          `Telefone: ${data.get("telefone")}`,
+          `Caso: ${data.get("caso")}`,
+        ].join("\n");
+        window.location.href = whatsappUrl(message);
+      });
+    </script>
+  </body>
+</html>
